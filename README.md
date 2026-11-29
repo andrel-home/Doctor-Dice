@@ -1,6 +1,6 @@
 # Doctor-Dice
 
-This game is a simple wave-based movement shooter. The gimmick was that the gun clip was replaced with a dice, and every time you reloaded your six-shooter, you would receive a random number of bullets.
+This game is a simple wave-based movement shooter. The gimmick was that the gun clip was replaced with a dice, and every time you reloaded your six-shooter, you would receive a random number of bullets. Featuring the voice of Sheldon Lee Cooper from The Big Bang Theory.
 
 Enemy art created by my friend Lucas. Made within 2 days for the GMTK 2022 game jam.
 Theme was Roll of the Dice. https://andre-l.itch.io/doctor-dice
